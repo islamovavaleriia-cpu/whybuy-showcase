@@ -4,7 +4,7 @@
 
 [Русская версия →](README.md) · Live product: [whybuy.online](https://whybuy.online) · Author: [Valeriia Islamova](https://whybuy.online/cv/)
 
-> This is a showcase, not the product source. It contains the architecture, a breakdown of engineering decisions and several modules from production code (no secrets or configuration). The main repository is private. The product UI and code comments are in Russian.
+> This is the write-up: architecture, engineering decisions and a few annotated modules. The full source is open in [whybuy](https://github.com/islamovavaleriia-cpu/whybuy). The product UI and code comments are in Russian.
 
 ![App home screen](docs/screenshots/app-home.jpg)
 
@@ -110,4 +110,4 @@ Production is more than code. Real incidents are in [docs/engineering-log.md](do
 
 ---
 
-The code in this repository is published for review only and is not released under an open-source license. © Valeriia Islamova, 2026.
+**The full WhyBuy source is open under AGPL-3.0:** [github.com/islamovavaleriia-cpu/whybuy](https://github.com/islamovavaleriia-cpu/whybuy). The modules here are excerpts for the write-up. © Valeriia Islamova, 2026.
